@@ -1,7 +1,7 @@
 name = "SmoothLocalProjections"
 uuid = "991a0c71-be35-46d8-9952-fa18ace04789"
-authors = ["JJ Lee"]
 version = "1.0.0"
+authors = ["JJ Lee"]
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
@@ -15,11 +15,12 @@ Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [compat]
-julia = "1.9"
 CSV = "0.10.14"
 DataFrames = "1.6.1"
 Distributions = "0.25.109"
 Plots = "1.40.0"
+Statistics = "1"
+julia = "1.9"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
